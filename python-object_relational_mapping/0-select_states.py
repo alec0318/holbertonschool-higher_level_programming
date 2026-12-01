@@ -6,7 +6,7 @@ import MySQLdb
 import sys
 
 
-def main():
+if __name__ == "__main__":
 
     db = MySQLdb.connect(
         host="localhost",
@@ -26,7 +26,3 @@ def main():
             cur.close()
     finally:
         db.close()
-
-
-if __name__ == "__main__":
-    main()
