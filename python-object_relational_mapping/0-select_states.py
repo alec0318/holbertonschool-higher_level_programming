@@ -1,3 +1,7 @@
+#!/usr/bin/env python3
+"""Lists all the states"""
+
+
 import MySQLdb
 import sys
 
