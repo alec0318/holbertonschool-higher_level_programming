@@ -1,6 +1,7 @@
 import MySQLdb
 import sys
 
+
 def main():
 
     db = MySQLdb.connect(
@@ -11,14 +12,17 @@ def main():
         db=sys.argv[3],
     )
 
-    cur = db.cursor()
-    cur.execute("SELECT * FROM states ORDER BY id ASC")
+    try:
+        cur = db.cursor()
+        try:
+            cur.execute("SELECT * FROM states ORDER BY id ASC")
+            for state in cur.fetchall():
+                print(tuple(state))
+        finally:
+            cur.close()
+    finally:
+        db.close()
 
-    for state in cur.fetchall():
-        print(tuple(state))
-
-    cur.close()
-    db.close()
 
 if __name__ == "__main__":
     main()
