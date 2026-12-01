@@ -20,8 +20,8 @@ if __name__ == "__main__":
         cur = db.cursor()
         try:
             cur.execute("SELECT * FROM states ORDER BY id ASC")
-            for state in cur.fetchall():
-                print(tuple(state))
+            for state in cur:
+                print(state)
         finally:
             cur.close()
     finally:
