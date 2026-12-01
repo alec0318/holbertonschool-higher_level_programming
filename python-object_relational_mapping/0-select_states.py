@@ -8,7 +8,7 @@ import sys
 
 if __name__ == "__main__":
 
-    connection = MySQLdb.connect(
+    db = MySQLdb.connect(
         host="localhost",
         port=3306,
         user=sys.argv[1],
@@ -17,12 +17,12 @@ if __name__ == "__main__":
     )
 
     try:
-        cursor = connection.cursor()
+        cur = db.cursor()
         try:
-            cursor.execute("SELECT * FROM states ORDER BY id ASC")
-            for row in cursor:
-                print(row)
+            cur.execute("SELECT * FROM states ORDER BY id ASC")
+            for state in cur:
+                print(state)
         finally:
-            cursor.close()
+            cur.close()
     finally:
-        connection.close()
+        db.close()
