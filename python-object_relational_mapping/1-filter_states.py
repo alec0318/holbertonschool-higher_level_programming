@@ -1,8 +1,10 @@
 #!/usr/bin/python3
+"""Lists all states that start with N"""
+
+
 import MySQLdb
 import sys
 
-"""Lists all states that start with N"""
 
 
 def main():
