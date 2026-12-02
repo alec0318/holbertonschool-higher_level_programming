@@ -20,7 +20,7 @@ def main():
         try:
             query = (
                 "SELECT * FROM states "
-                "WHERE name = '{}' "
+                "WHERE BINARY name = '{}' "
                 "ORDER BY id ASC"
                 ).format(sys.argv[4])
 
