@@ -18,9 +18,11 @@ def main():
     try:
         cur = db.cursor()
         try:
-            query = "SELECT * FROM states "
-            "WHERE name = '{}' "
-            "ORDER BY id ASC".format(sys.argv[4])
+            query = (
+                "SELECT * FROM states "
+                "WHERE name = '{}' "
+                "ORDER BY id ASC"
+                ).format(sys.argv[4])
 
             cur.execute(query)
             for state in cur.fetchall():
