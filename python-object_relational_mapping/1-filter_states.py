@@ -6,7 +6,6 @@ import MySQLdb
 import sys
 
 
-
 def main():
     db = MySQLdb.connect(
         host="localhost",
