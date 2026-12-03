@@ -26,6 +26,8 @@ def main():
             )
 
             cur.execute(query, (sys.argv[4],))
+            for state in cur.fetchall():
+                print(state)
 
         finally:
             cur.close()
