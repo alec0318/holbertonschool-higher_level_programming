@@ -26,8 +26,8 @@ def main():
                 )
 
             cur.execute(query)
-            for city, state in cur.fetchall():
-                print("{}: {}".format(city, state))
+            for row in cur.fetchall():
+                print(row)
 
         finally:
             cur.close()
