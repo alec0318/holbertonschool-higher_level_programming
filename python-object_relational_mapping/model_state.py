@@ -1,10 +1,10 @@
 #!/usr/bin/python3
+"""python file that contains the class definition of a state"""
 from sqlalchemy import Column, Integer, String
 from sqlalchemy.ext.declarative import declarative_base
-"""python file that contains the class definition of a state"""
 
 
-"""Defiines base"""
+"""Defines base"""
 Base = declarative_base()
 
 
