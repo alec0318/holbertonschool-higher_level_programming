@@ -1,8 +1,10 @@
 #!/usr/bin/python3
 """takes a name of a state and prints all cities in that state"""
 
+
 import sys
 import MySQLdb
+
 
 def main():
     db = MySQLdb.connect(
@@ -17,16 +19,15 @@ def main():
         cur = db.cursor()
         try:
             query = (
-                "SELECT cities.id, cities.name"
-                "FROM cities JOIN states"
-                "ON cities.state_id = state.id" 
-                "WHERE states.name = %s"
-                "ORDER BY cities.id ASC"
+                "SELECT cities.name "
+                "FROM cities JOIN states "
+                "ON cities.state_id = states.id "
+                "WHERE states.name = %s "
+                "ORDER BY cities.id ASC "
                 )
-            
+
             cur.execute(query, (sys.argv[4],))
-            for row in cur.fetchall():
-                print(row)
+            print(", ".join(row[0] for row in cur.fetchall()))
 
         finally:
             cur.close()
