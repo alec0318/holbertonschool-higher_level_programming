@@ -3,3 +3,4 @@
 2-my_filter_states.py: takes an argument and displays all values in the states
 3-my_safe_filter_states.py: prevents SQL injection
 4-cities_by_states.py: lists all the cities and the states
+model_state.py: creates a class using SQLAlchemy that creates a table named states
