@@ -31,7 +31,7 @@ def main():
                 ).order_by(State.id)
             )
         for state in states:
-            print("{}: {}".format(State.id, State.name))
+            print("{}: {}".format(state.id, state.name))
     finally:
         session.close()
 
