@@ -5,3 +5,4 @@
 4-cities_by_states.py: lists all the cities and the states
 model_state.py: creates a class using SQLAlchemy that creates a table named states
 7-model_state_fetch_all.py: creates a script that prints all the states from the states table using SQLAlchemy
+8-model_state_fetch_first.py: prints the first state from the table
