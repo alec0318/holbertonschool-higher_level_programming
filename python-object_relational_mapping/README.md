@@ -10,3 +10,4 @@ model_state.py: creates a class using SQLAlchemy that creates a table named stat
 10-model_state_my_get.py: script that prints the state object with the name pass as the argument
 11-model_state_insert.py: script that adds the state Louisiana
 12-model_state_update_id_2.py: script that updates the state name in id = 2
+13-model_state_delete_a.py: script that deletes all states that contain the letter a
