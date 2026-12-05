@@ -8,7 +8,7 @@ from sqlalchemy.orm import sessionmaker
 
 def main():
     engine = create_engine(
-        "mysql+mysqlb+://{}:{}@localhost/{}".format(
+        "mysql+mysqldb+://{}:{}@localhost/{}".format(
             sys.argv[1], sys.argv[2], sys.argv[3]
         ),
         pool_pre_ping=True
@@ -19,11 +19,10 @@ def main():
 
     try:
         states = session.query(State).filter(
-            State.name.like("%a%").all()
-            )
+            State.name.like("%a%")).all()
         for state in states:
             session.delete(state)
-            session.commit()
+        session.commit()
     finally:
         session.close()
 
