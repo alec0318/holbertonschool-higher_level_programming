@@ -25,9 +25,9 @@ def main():
 
     """select states and print them"""
     try:
-        states = session.query(State).order_by(State, id).all()
+        states = session.query(State).order_by(State.id).all()
         for state in states:
-            print("{}: {}".format(state.id, state))
+            print("{}: {}".format(state.id, state.name))
     finally:
         session.close()
 
