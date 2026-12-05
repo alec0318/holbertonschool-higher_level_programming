@@ -7,3 +7,5 @@ model_state.py: creates a class using SQLAlchemy that creates a table named stat
 7-model_state_fetch_all.py: creates a script that prints all the states from the states table using SQLAlchemy
 8-model_state_fetch_first.py: prints the first state from the table
 9-model_state_filter_a.py: filter states that contain 'a' in their name
+10-model_state_my_get.py: script that prints the state object with the name pass as the argument
+11-model_state_insert.py: script that adds the state Louisiana
