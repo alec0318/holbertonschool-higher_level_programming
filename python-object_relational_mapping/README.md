@@ -11,3 +11,4 @@ model_state.py: creates a class using SQLAlchemy that creates a table named stat
 11-model_state_insert.py: script that adds the state Louisiana
 12-model_state_update_id_2.py: script that updates the state name in id = 2
 13-model_state_delete_a.py: script that deletes all states that contain the letter a
+14-model_city_fetch_by_state.py: script that prints all city objects from the database
